@@ -1,79 +1,32 @@
-<div align="center">
+# Hi, I'm Sai Krupal Kusanapelli
 
-# 👋 Hi, I'm Krupal Sai
+### Founder & Operator, Student Platform · AI/ML & Full-Stack Developer
 
-### 🔐 Beginner in Cyber Security | 🐧 Learning Linux | 🧠 Sharpening Aptitude & Reasoning
+I build and operate production software used by real people every day.
 
-[![GitHub followers](https://img.shields.io/github/followers/krupalsai?style=social)](https://github.com/krupalsai)
+## 🚀 Student Platform — live in production
 
-</div>
+A student-services platform serving **150+ students across 2 colleges**, running at [studentplatform.dev](https://studentplatform.dev):
 
----
+- **59 real payments** (₹1,29,800) verified automatically through Razorpay webhooks — zero manual checking
+- **165 API routes** and **113 database migrations**, solo-built and operated
+- WhatsApp support bot answering **400+ student messages** from 56 verified knowledge entries and live database reads
+- College ID photo verification, batch management, and court-case alerts
 
-## 👨‍💻 About Me
+**Stack:** Next.js · TypeScript · PostgreSQL (Supabase) · Vercel · WhatsApp Business API · Razorpay
 
-I'm a passionate learner currently building a strong foundation in **cyber security** and **computer fundamentals**.  
-I believe in learning by doing — and I document everything I learn right here on GitHub.
+## 🛠️ More of my work
 
-- 🔐 Exploring **Cyber Security** — networking, attacks, tools, and ethical hacking
-- 🐧 Getting hands-on with **Linux** — commands, file system, permissions
-- 🧮 Practicing **Aptitude & Reasoning** for competitive exams and interviews
-- 📚 Documenting my entire journey publicly to help others learn too
+| Project | What it is |
+|---|---|
+| [student-platform-public](https://github.com/krupalsai/student-platform-public) | Public showcase of the live platform |
+| [student-support-agent](https://github.com/krupalsai/student-support-agent) | Python support agent for students |
+| [Job-hunt](https://github.com/krupalsai/Job-hunt) | Job-tracking app with daily verified listings |
+| [docscan](https://github.com/krupalsai/docscan) | OpenCV document-photo quality checker |
+| [krupal-sai-portfolio](https://github.com/krupalsai/krupal-sai-portfolio) | My portfolio site |
 
----
+## 💻 Tech I work with
 
-## 🛠️ Currently Learning
+Python · TypeScript · JavaScript · Next.js · PostgreSQL · Supabase · REST APIs · Playwright · Linux
 
-```
-Cyber Security  ████████░░░░░░░░  40%
-Linux           ██████░░░░░░░░░░  35%
-Networking      █████░░░░░░░░░░░  30%
-Aptitude        ███████░░░░░░░░░  45%
-Reasoning       ███████░░░░░░░░░  45%
-```
-
----
-
-## 📂 My Repositories
-
-| Repository | Description |
-|------------|-------------|
-| [🛡️ cyber-security-for-beginners](https://github.com/krupalsai/cyber-security-for-beginners) | My cyber security notes — roadmap, tools, attacks, Linux commands & more |
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-![Krupal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=krupalsai&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krupalsai&layout=compact&theme=dark&hide_border=true)
-
-</div>
-
----
-
-## 🎯 My Goals for 2025
-
-- [ ] Complete TryHackMe beginner path
-- [ ] Get comfortable with Kali Linux
-- [ ] Understand all OWASP Top 10 vulnerabilities
-- [ ] Pass CompTIA Security+ exam
-- [ ] Solve 50+ aptitude and reasoning problems
-- [ ] Document 10+ topics on GitHub
-
----
-
-## 💬 Quote I Live By
-
-> *"The more you sweat in training, the less you bleed in battle."*  
-> — Every cyber security mentor ever
-
----
-
-<div align="center">
-
-📍 India &nbsp;|&nbsp; 🌱 Learning Every Day &nbsp;|&nbsp; 🤝 Open to Collaborate
-
-</div>
+📍 Karimnagar, Telangana, India · Open to AI/ML and full-stack roles · [LinkedIn](https://linkedin.com/in/krupal-sai)
